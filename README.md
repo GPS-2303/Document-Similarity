@@ -56,21 +56,3 @@ If you modify `similarity.proto`, regenerate protobuf/gRPC Python files:
 python -m grpc_tools.protoc -I. --python_out=. --grpc_python_out=. similarity.proto
 ```
 
-## Publishing to GitHub
-
-Initialize git and create your first commit:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: distributed document similarity with gRPC"
-```
-
-Create a new repository on GitHub, then link and push:
-
-```bash
-git remote add origin <your-repo-url>
-git branch -M main
-git push -u origin main
-```
-
