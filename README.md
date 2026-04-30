@@ -74,7 +74,3 @@ git branch -M main
 git push -u origin main
 ```
 
-## Notes
-
-- The file `WhatsApp Image 2026-04-20 at 17.54.59.jpeg` is not required for the application runtime.
-- You can remove it before publishing if it is unrelated to the project.
